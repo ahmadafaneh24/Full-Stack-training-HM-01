@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Registration Form</title>
+
+    <style>
+        .canvas {
+            color: #101844;
+        }
+
+        .form {
+            width: 90%;
+            max-width: 650px;
+            margin: 20px auto;
+        }
+
+        .form-box {
+            border: 1px solid #a9bddc;
+            border-radius: 6px;
+            padding: 15px;
+        }
+
+        .form-title {
+            font-size: 22px;
+            font-weight: bold;
+        }
+
+        .field {
+            width: 100%;
+            box-sizing: border-box;
+            margin-bottom: 10px;
+            padding: 6px;
+            border: 1px solid #a9bddc;
+            border-radius: 4px;
+        }
+
+        .terms {
+            margin-top: 12px;
+        }
+
+        .button {
+            background-color: #0565ef;
+            color: white;
+            width: 100%;
+            padding: 12px;
+            border: none;
+            border-radius: 6px;
+            margin-top: 10px;
+            font-size: 18px;
+        }
+    </style>
+</head>
+<body class="canvas">
+    <form class="form" method="post">
+        <fieldset class="form-box">
+            <legend class="form-title">Create your account</legend>
+
+            <label>
+                Full name
+                <br>
+                <input class="field" type="text" required>
+            </label>
+            <br>
+
+            <label>
+                Email
+                <br>
+                <input class="field" type="email" required>
+            </label>
+            <br>
+
+            <label>
+                Password
+                <br>
+                <input class="field" type="password" required>
+            </label>
+            <br>
+
+            <label>
+                Phone
+                <br>
+                <input class="field" type="tel" required>
+            </label>
+            <br>
+
+            <label>
+                Birth date
+                <br>
+                <input class="field" type="date" required>
+            </label>
+            <br>
+
+            <label>
+                Country
+                <br>
+                <select class="field" required>
+                    <option value="">Choose a country</option>
+                    <option value="jo">Jordan</option>
+                    <option value="usa">America</option>
+                </select>
+            </label>
+            <br>
+
+            <label>Preferred contact</label>
+            <br>
+            <label>
+                <input type="radio" value="email" required>
+                Email
+            </label>
+            <label>
+                <input type="radio" value="phone">
+                Phone
+            </label>
+            <br>
+
+            <label>
+                <input class="terms" type="checkbox" required>
+                I accept the terms
+            </label>
+            <br>
+
+            <button class="button" type="submit">Create account</button>
+        </fieldset>
+    </form>
+</body>
+</html>
